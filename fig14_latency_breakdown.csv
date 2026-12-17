@@ -1,0 +1,3 @@
+﻿panel,transfer_size_bytes,published_total_latency_us,published_hw_transport_pct,submission_sync_est_us,orchestration_est_us,hw_transport_est_us,notification_est_us
+a,65536,17.7,89.4,0.85,0.67,15.79,0.36
+b,67108864,419.2,93.2,13.48,14.66,390.47,0.58

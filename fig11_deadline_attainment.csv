@@ -1,0 +1,8 @@
+﻿panel,host_pair,dispatch_window,policy,runs,on_time_pct
+a,A,64,FIFO,3,34.01
+a,A,64,EDF,3,48.23
+a,A,64,Bypass,3,99.87
+b,B,1,FIFO,5,0
+b,B,1,EDF,5,23.45
+b,B,1,EDF + cancel,5,24.54
+b,B,1,Bypass,5,99.77

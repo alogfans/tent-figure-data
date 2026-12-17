@@ -1,0 +1,241 @@
+﻿panel,operation,block_size_bytes,system,metric,value,unit,plot_point_status
+a,Read,4096,TENT,Throughput,0.831385,GB/s,visible
+a,Read,8192,TENT,Throughput,1.552579,GB/s,visible
+a,Read,16384,TENT,Throughput,2.777681,GB/s,visible
+a,Read,32768,TENT,Throughput,4.980445,GB/s,visible
+a,Read,65536,TENT,Throughput,8.147815,GB/s,visible
+a,Read,131072,TENT,Throughput,14.262605,GB/s,visible
+a,Read,262144,TENT,Throughput,24.527894,GB/s,visible
+a,Read,524288,TENT,Throughput,34.281412,GB/s,visible
+a,Read,1048576,TENT,Throughput,52.517001,GB/s,visible
+a,Read,2097152,TENT,Throughput,72.860236,GB/s,visible
+a,Read,4194304,TENT,Throughput,97.456381,GB/s,visible
+a,Read,8388608,TENT,Throughput,128.854106,GB/s,visible
+a,Read,16777216,TENT,Throughput,153.512165,GB/s,visible
+a,Read,33554432,TENT,Throughput,167.59104,GB/s,visible
+a,Read,67108864,TENT,Throughput,175.992784,GB/s,visible
+a,Read,4096,Mooncake TE,Throughput,0.342342,GB/s,visible
+a,Read,8192,Mooncake TE,Throughput,0.888809,GB/s,visible
+a,Read,16384,Mooncake TE,Throughput,1.810614,GB/s,visible
+a,Read,32768,Mooncake TE,Throughput,2.404422,GB/s,visible
+a,Read,65536,Mooncake TE,Throughput,5.286332,GB/s,visible
+a,Read,131072,Mooncake TE,Throughput,3.834661,GB/s,visible
+a,Read,262144,Mooncake TE,Throughput,8.914963,GB/s,visible
+a,Read,524288,Mooncake TE,Throughput,20.342148,GB/s,visible
+a,Read,1048576,Mooncake TE,Throughput,21.46591,GB/s,visible
+a,Read,2097152,Mooncake TE,Throughput,62.053172,GB/s,visible
+a,Read,4194304,Mooncake TE,Throughput,66.858158,GB/s,visible
+a,Read,8388608,Mooncake TE,Throughput,90.330094,GB/s,visible
+a,Read,16777216,Mooncake TE,Throughput,108.326703,GB/s,visible
+a,Read,33554432,Mooncake TE,Throughput,121.092157,GB/s,visible
+a,Read,67108864,Mooncake TE,Throughput,132.461559,GB/s,visible
+a,Read,4096,NIXL,Throughput,0.3813,GB/s,visible
+a,Read,8192,NIXL,Throughput,0.74052,GB/s,visible
+a,Read,16384,NIXL,Throughput,1.452699,GB/s,visible
+a,Read,32768,NIXL,Throughput,2.812138,GB/s,visible
+a,Read,65536,NIXL,Throughput,5.446706,GB/s,visible
+a,Read,131072,NIXL,Throughput,9.697112,GB/s,visible
+a,Read,262144,NIXL,Throughput,15.622153,GB/s,visible
+a,Read,524288,NIXL,Throughput,19.999661,GB/s,visible
+a,Read,1048576,NIXL,Throughput,20.037357,GB/s,visible
+a,Read,2097152,NIXL,Throughput,19.878218,GB/s,visible
+a,Read,4194304,NIXL,Throughput,19.960995,GB/s,visible
+a,Read,8388608,NIXL,Throughput,17.803711,GB/s,visible
+a,Read,16777216,NIXL,Throughput,17.040546,GB/s,visible
+a,Read,33554432,NIXL,Throughput,14.309308,GB/s,visible
+a,Read,67108864,NIXL,Throughput,13.813915,GB/s,visible
+a,Read,4096,UCCL,Throughput,0.356572,GB/s,visible
+a,Read,8192,UCCL,Throughput,0.660488,GB/s,visible
+a,Read,16384,UCCL,Throughput,1.200253,GB/s,visible
+a,Read,32768,UCCL,Throughput,2.020453,GB/s,visible
+a,Read,65536,UCCL,Throughput,3.053841,GB/s,visible
+a,Read,131072,UCCL,Throughput,5.560915,GB/s,visible
+a,Read,262144,UCCL,Throughput,8.639135,GB/s,visible
+a,Read,524288,UCCL,Throughput,12.599425,GB/s,visible
+a,Read,1048576,UCCL,Throughput,15.716532,GB/s,visible
+a,Read,2097152,UCCL,Throughput,18.420416,GB/s,visible
+a,Read,4194304,UCCL,Throughput,18.913846,GB/s,visible
+a,Read,8388608,UCCL,Throughput,20.981172,GB/s,visible
+a,Read,16777216,UCCL,Throughput,21.289168,GB/s,visible
+a,Read,33554432,UCCL,Throughput,21.480519,GB/s,visible
+a,Read,67108864,UCCL,Throughput,21.395332,GB/s,visible
+b,Read,4096,TENT,P99 latency,11,us,outside_x_range
+b,Read,8192,TENT,P99 latency,11,us,outside_x_range
+b,Read,16384,TENT,P99 latency,13,us,outside_x_range
+b,Read,32768,TENT,P99 latency,14,us,outside_x_range
+b,Read,65536,TENT,P99 latency,17,us,outside_x_range
+b,Read,131072,TENT,P99 latency,19,us,outside_x_range
+b,Read,262144,TENT,P99 latency,23,us,visible
+b,Read,524288,TENT,P99 latency,32,us,visible
+b,Read,1048576,TENT,P99 latency,44,us,visible
+b,Read,2097152,TENT,P99 latency,59,us,visible
+b,Read,4194304,TENT,P99 latency,88,us,visible
+b,Read,8388608,TENT,P99 latency,131,us,visible
+b,Read,16777216,TENT,P99 latency,219,us,visible
+b,Read,33554432,TENT,P99 latency,406.3,us,visible
+b,Read,67108864,TENT,P99 latency,763,us,visible
+b,Read,4096,Mooncake TE,P99 latency,13,us,outside_x_range
+b,Read,8192,Mooncake TE,P99 latency,14,us,outside_x_range
+b,Read,16384,Mooncake TE,P99 latency,15,us,outside_x_range
+b,Read,32768,Mooncake TE,P99 latency,18,us,outside_x_range
+b,Read,65536,Mooncake TE,P99 latency,20,us,outside_x_range
+b,Read,131072,Mooncake TE,P99 latency,22,us,outside_x_range
+b,Read,262144,Mooncake TE,P99 latency,25,us,visible
+b,Read,524288,Mooncake TE,P99 latency,30,us,visible
+b,Read,1048576,Mooncake TE,P99 latency,39,us,visible
+b,Read,2097152,Mooncake TE,P99 latency,57,us,visible
+b,Read,4194304,Mooncake TE,P99 latency,95,us,visible
+b,Read,8388608,Mooncake TE,P99 latency,186,us,visible
+b,Read,16777216,Mooncake TE,P99 latency,334,us,visible
+b,Read,33554432,Mooncake TE,P99 latency,584,us,visible
+b,Read,67108864,Mooncake TE,P99 latency,1055,us,visible
+b,Read,4096,NIXL,P99 latency,17,us,outside_x_range
+b,Read,8192,NIXL,P99 latency,17,us,outside_x_range
+b,Read,16384,NIXL,P99 latency,17,us,outside_x_range
+b,Read,32768,NIXL,P99 latency,21,us,outside_x_range
+b,Read,65536,NIXL,P99 latency,21,us,outside_x_range
+b,Read,131072,NIXL,P99 latency,23,us,outside_x_range
+b,Read,262144,NIXL,P99 latency,30,us,visible
+b,Read,524288,NIXL,P99 latency,49,us,visible
+b,Read,1048576,NIXL,P99 latency,101,us,visible
+b,Read,2097152,NIXL,P99 latency,205,us,visible
+b,Read,4194304,NIXL,P99 latency,415,us,visible
+b,Read,8388608,NIXL,P99 latency,2860,us,outside_y_range
+b,Read,16777216,NIXL,P99 latency,3538,us,outside_y_range
+b,Read,33554432,NIXL,P99 latency,8961,us,outside_y_range
+b,Read,67108864,NIXL,P99 latency,16915,us,outside_y_range
+b,Read,4096,UCCL,P99 latency,12.5,us,outside_x_range
+b,Read,8192,UCCL,P99 latency,14.4,us,outside_x_range
+b,Read,16384,UCCL,P99 latency,14.8,us,outside_x_range
+b,Read,32768,UCCL,P99 latency,17.5,us,outside_x_range
+b,Read,65536,UCCL,P99 latency,28.6,us,outside_x_range
+b,Read,131072,UCCL,P99 latency,42.9,us,outside_x_range
+b,Read,262144,UCCL,P99 latency,44.4,us,visible
+b,Read,524288,UCCL,P99 latency,54.9,us,visible
+b,Read,1048576,UCCL,P99 latency,84.5,us,visible
+b,Read,2097152,UCCL,P99 latency,129.8,us,visible
+b,Read,4194304,UCCL,P99 latency,431.2,us,visible
+b,Read,8388608,UCCL,P99 latency,749.9,us,visible
+b,Read,16777216,UCCL,P99 latency,1367.9,us,outside_y_range
+b,Read,33554432,UCCL,P99 latency,2880.9,us,outside_y_range
+b,Read,67108864,UCCL,P99 latency,5855.4,us,outside_y_range
+c,Write,4096,TENT,Throughput,0.850414,GB/s,visible
+c,Write,8192,TENT,Throughput,1.666271,GB/s,visible
+c,Write,16384,TENT,Throughput,2.904124,GB/s,visible
+c,Write,32768,TENT,Throughput,5.055809,GB/s,visible
+c,Write,65536,TENT,Throughput,9.099075,GB/s,visible
+c,Write,131072,TENT,Throughput,15.566328,GB/s,visible
+c,Write,262144,TENT,Throughput,26.205057,GB/s,visible
+c,Write,524288,TENT,Throughput,40.852974,GB/s,visible
+c,Write,1048576,TENT,Throughput,49.3115,GB/s,visible
+c,Write,2097152,TENT,Throughput,73.944186,GB/s,visible
+c,Write,4194304,TENT,Throughput,111.074914,GB/s,visible
+c,Write,8388608,TENT,Throughput,140.454991,GB/s,visible
+c,Write,16777216,TENT,Throughput,158.363575,GB/s,visible
+c,Write,33554432,TENT,Throughput,171.333733,GB/s,visible
+c,Write,67108864,TENT,Throughput,177.928421,GB/s,visible
+c,Write,4096,Mooncake TE,Throughput,0.547996,GB/s,visible
+c,Write,8192,Mooncake TE,Throughput,1.174789,GB/s,visible
+c,Write,16384,Mooncake TE,Throughput,1.604771,GB/s,visible
+c,Write,32768,Mooncake TE,Throughput,4.175859,GB/s,visible
+c,Write,65536,Mooncake TE,Throughput,5.366094,GB/s,visible
+c,Write,131072,Mooncake TE,Throughput,3.789919,GB/s,visible
+c,Write,262144,Mooncake TE,Throughput,9.876035,GB/s,visible
+c,Write,524288,Mooncake TE,Throughput,26.376954,GB/s,visible
+c,Write,1048576,Mooncake TE,Throughput,39.182353,GB/s,visible
+c,Write,2097152,Mooncake TE,Throughput,73.694568,GB/s,visible
+c,Write,4194304,Mooncake TE,Throughput,69.253492,GB/s,visible
+c,Write,8388608,Mooncake TE,Throughput,79.677969,GB/s,visible
+c,Write,16777216,Mooncake TE,Throughput,118.521333,GB/s,visible
+c,Write,33554432,Mooncake TE,Throughput,123.168553,GB/s,visible
+c,Write,67108864,Mooncake TE,Throughput,133.102302,GB/s,visible
+c,Write,4096,NIXL,Throughput,0.31586,GB/s,visible
+c,Write,8192,NIXL,Throughput,0.953359,GB/s,visible
+c,Write,16384,NIXL,Throughput,1.972398,GB/s,visible
+c,Write,32768,NIXL,Throughput,3.596402,GB/s,visible
+c,Write,65536,NIXL,Throughput,6.37917,GB/s,visible
+c,Write,131072,NIXL,Throughput,12.075369,GB/s,visible
+c,Write,262144,NIXL,Throughput,20.693452,GB/s,visible
+c,Write,524288,NIXL,Throughput,27.060026,GB/s,visible
+c,Write,1048576,NIXL,Throughput,45.547715,GB/s,visible
+c,Write,2097152,NIXL,Throughput,41.514917,GB/s,visible
+c,Write,4194304,NIXL,Throughput,45.823738,GB/s,visible
+c,Write,8388608,NIXL,Throughput,46.028027,GB/s,visible
+c,Write,16777216,NIXL,Throughput,46.006334,GB/s,visible
+c,Write,33554432,NIXL,Throughput,46.222205,GB/s,visible
+c,Write,67108864,NIXL,Throughput,46.045792,GB/s,visible
+c,Write,4096,UCCL,Throughput,0.369489,GB/s,visible
+c,Write,8192,UCCL,Throughput,0.738273,GB/s,visible
+c,Write,16384,UCCL,Throughput,1.315929,GB/s,visible
+c,Write,32768,UCCL,Throughput,2.320401,GB/s,visible
+c,Write,65536,UCCL,Throughput,4.221626,GB/s,visible
+c,Write,131072,UCCL,Throughput,7.304491,GB/s,visible
+c,Write,262144,UCCL,Throughput,10.041991,GB/s,visible
+c,Write,524288,UCCL,Throughput,13.932344,GB/s,visible
+c,Write,1048576,UCCL,Throughput,16.189748,GB/s,visible
+c,Write,2097152,UCCL,Throughput,19.96143,GB/s,visible
+c,Write,4194304,UCCL,Throughput,20.411485,GB/s,visible
+c,Write,8388608,UCCL,Throughput,21.504714,GB/s,visible
+c,Write,16777216,UCCL,Throughput,21.792714,GB/s,visible
+c,Write,33554432,UCCL,Throughput,21.829763,GB/s,visible
+c,Write,67108864,UCCL,Throughput,22.00018,GB/s,visible
+d,Write,4096,TENT,P99 latency,11,us,outside_x_range
+d,Write,8192,TENT,P99 latency,11,us,outside_x_range
+d,Write,16384,TENT,P99 latency,12,us,outside_x_range
+d,Write,32768,TENT,P99 latency,14,us,outside_x_range
+d,Write,65536,TENT,P99 latency,15,us,outside_x_range
+d,Write,131072,TENT,P99 latency,18,us,outside_x_range
+d,Write,262144,TENT,P99 latency,21,us,visible
+d,Write,524288,TENT,P99 latency,27,us,visible
+d,Write,1048576,TENT,P99 latency,46,us,visible
+d,Write,2097152,TENT,P99 latency,59,us,visible
+d,Write,4194304,TENT,P99 latency,79,us,visible
+d,Write,8388608,TENT,P99 latency,121,us,visible
+d,Write,16777216,TENT,P99 latency,212,us,visible
+d,Write,33554432,TENT,P99 latency,397,us,visible
+d,Write,67108864,TENT,P99 latency,757,us,visible
+d,Write,4096,Mooncake TE,P99 latency,13,us,outside_x_range
+d,Write,8192,Mooncake TE,P99 latency,14,us,outside_x_range
+d,Write,16384,Mooncake TE,P99 latency,15,us,outside_x_range
+d,Write,32768,Mooncake TE,P99 latency,17,us,outside_x_range
+d,Write,65536,Mooncake TE,P99 latency,18,us,outside_x_range
+d,Write,131072,Mooncake TE,P99 latency,19,us,outside_x_range
+d,Write,262144,Mooncake TE,P99 latency,21,us,visible
+d,Write,524288,Mooncake TE,P99 latency,27,us,visible
+d,Write,1048576,Mooncake TE,P99 latency,36,us,visible
+d,Write,2097152,Mooncake TE,P99 latency,54,us,visible
+d,Write,4194304,Mooncake TE,P99 latency,91,us,visible
+d,Write,8388608,Mooncake TE,P99 latency,157,us,visible
+d,Write,16777216,Mooncake TE,P99 latency,292,us,visible
+d,Write,33554432,Mooncake TE,P99 latency,563,us,visible
+d,Write,67108864,Mooncake TE,P99 latency,1045,us,visible
+d,Write,4096,NIXL,P99 latency,16,us,outside_x_range
+d,Write,8192,NIXL,P99 latency,18,us,outside_x_range
+d,Write,16384,NIXL,P99 latency,15,us,outside_x_range
+d,Write,32768,NIXL,P99 latency,16,us,outside_x_range
+d,Write,65536,NIXL,P99 latency,19,us,outside_x_range
+d,Write,131072,NIXL,P99 latency,21,us,outside_x_range
+d,Write,262144,NIXL,P99 latency,26,us,visible
+d,Write,524288,NIXL,P99 latency,39,us,visible
+d,Write,1048576,NIXL,P99 latency,52,us,visible
+d,Write,2097152,NIXL,P99 latency,106,us,visible
+d,Write,4194304,NIXL,P99 latency,188,us,visible
+d,Write,8388608,NIXL,P99 latency,362,us,visible
+d,Write,16777216,NIXL,P99 latency,735,us,visible
+d,Write,33554432,NIXL,P99 latency,1458,us,outside_y_range
+d,Write,67108864,NIXL,P99 latency,2922,us,outside_y_range
+d,Write,4096,UCCL,P99 latency,12.6,us,outside_x_range
+d,Write,8192,UCCL,P99 latency,12,us,outside_x_range
+d,Write,16384,UCCL,P99 latency,13.6,us,outside_x_range
+d,Write,32768,UCCL,P99 latency,15.5,us,outside_x_range
+d,Write,65536,UCCL,P99 latency,16.8,us,outside_x_range
+d,Write,131072,UCCL,P99 latency,26.3,us,outside_x_range
+d,Write,262144,UCCL,P99 latency,34.7,us,visible
+d,Write,524288,UCCL,P99 latency,40.1,us,visible
+d,Write,1048576,UCCL,P99 latency,151.2,us,visible
+d,Write,2097152,UCCL,P99 latency,208.8,us,visible
+d,Write,4194304,UCCL,P99 latency,285.9,us,visible
+d,Write,8388608,UCCL,P99 latency,568.5,us,visible
+d,Write,16777216,UCCL,P99 latency,1132.4,us,visible
+d,Write,33554432,UCCL,P99 latency,2279.1,us,outside_y_range
+d,Write,67108864,UCCL,P99 latency,4521.4,us,outside_y_range

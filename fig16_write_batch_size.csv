@@ -1,0 +1,25 @@
+﻿panel,operation,batch_size,system,metric,value,unit,plot_point_status
+,Write,1,TENT,Throughput,54.491682,GB/s,visible
+,Write,2,TENT,Throughput,67.779869,GB/s,visible
+,Write,4,TENT,Throughput,76.566789,GB/s,visible
+,Write,8,TENT,Throughput,82.038756,GB/s,visible
+,Write,16,TENT,Throughput,84.704526,GB/s,visible
+,Write,32,TENT,Throughput,87.105901,GB/s,visible
+,Write,64,TENT,Throughput,91.344007,GB/s,visible
+,Write,128,TENT,Throughput,91.844558,GB/s,visible
+,Write,1,Mooncake TE,Throughput,20.023423,GB/s,visible
+,Write,2,Mooncake TE,Throughput,37.457279,GB/s,visible
+,Write,4,Mooncake TE,Throughput,47.858785,GB/s,visible
+,Write,8,Mooncake TE,Throughput,65.614074,GB/s,visible
+,Write,16,Mooncake TE,Throughput,71.020094,GB/s,visible
+,Write,32,Mooncake TE,Throughput,75.189318,GB/s,visible
+,Write,64,Mooncake TE,Throughput,75.900911,GB/s,visible
+,Write,128,Mooncake TE,Throughput,72.137145,GB/s,visible
+,Write,1,NIXL,Throughput,21.180912,GB/s,visible
+,Write,2,NIXL,Throughput,22.010509,GB/s,visible
+,Write,4,NIXL,Throughput,22.621952,GB/s,visible
+,Write,8,NIXL,Throughput,19.846398,GB/s,visible
+,Write,16,NIXL,Throughput,22.99389,GB/s,visible
+,Write,32,NIXL,Throughput,22.478838,GB/s,visible
+,Write,64,NIXL,Throughput,22.959768,GB/s,visible
+,Write,128,NIXL,Throughput,22.927832,GB/s,visible

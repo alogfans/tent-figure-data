@@ -1,0 +1,31 @@
+﻿panel,scenario,measured_flow,configuration,offered_cross_traffic_GBps,cross_traffic_rail_count,cross_traffic_per_rail_GBps,p99_latency,latency_unit
+a,16 GB/s on one rail,Foreground,Without dynamic rail selection,16,1,,9.74,ms
+a,16 GB/s on one rail,Foreground,With dynamic rail selection,16,1,,6.00,ms
+a,16 GB/s over two rails,Foreground,Without dynamic rail selection,16,2,,8.30,ms
+a,16 GB/s over two rails,Foreground,With dynamic rail selection,16,2,,7.22,ms
+a,24 GB/s over two rails,Foreground,Without dynamic rail selection,24,2,,11.56,ms
+a,24 GB/s over two rails,Foreground,With dynamic rail selection,24,2,,12.46,ms
+b,16 GB/s on one rail,Background,Without dynamic rail selection,16,1,,6.55,ms
+b,16 GB/s on one rail,Background,With dynamic rail selection,16,1,,4.47,ms
+b,16 GB/s over two rails,Background,Without dynamic rail selection,16,2,,5.77,ms
+b,16 GB/s over two rails,Background,With dynamic rail selection,16,2,,8.53,ms
+b,24 GB/s over two rails,Background,Without dynamic rail selection,24,2,,7.69,ms
+b,24 GB/s over two rails,Background,With dynamic rail selection,24,2,,12.13,ms
+c,Separate GPU pairs,Foreground,Shared QP pool,,,12,166.6,us
+c,Separate GPU pairs,Foreground,Dedicated QPs + marking,,,12,58.8,us
+c,Separate GPU pairs,Foreground,+ Dynamic rail selection,,,12,63.7,us
+d,64 KiB writes,Foreground,Size only,,,,62.0,us
+d,64 KiB writes,Foreground,Fewer than four outstanding writes,,,,84.0,us
+d,64 KiB writes,Foreground,Foreground writes only,,,,50.8,us
+e,Conversation replay,Foreground,Size only,,,,6.15,ms
+e,Conversation replay,Foreground,Fewer than four outstanding writes,,,,6.20,ms
+e,Conversation replay,Foreground,Foreground writes only,,,,8.07,ms
+f,Conversation (staggered),Foreground,By size,,,,3.78,ms
+f,Conversation (staggered),Foreground,All foreground,,,,3.76,ms
+f,Conversation (staggered),Foreground,By application intent,,,,2.74,ms
+f,ToolAgent (staggered),Foreground,By size,,,,4.36,ms
+f,ToolAgent (staggered),Foreground,All foreground,,,,4.34,ms
+f,ToolAgent (staggered),Foreground,By application intent,,,,3.30,ms
+f,Conversation (simultaneous),Foreground,By size,,,,6.82,ms
+f,Conversation (simultaneous),Foreground,All foreground,,,,6.73,ms
+f,Conversation (simultaneous),Foreground,By application intent,,,,7.55,ms

@@ -1,0 +1,55 @@
+﻿panel,operation,submission_threads,system,metric,value,unit,plot_point_status
+a,Read,1,TENT,Throughput,19.423036,GB/s,visible
+a,Read,8,TENT,Throughput,144.551018,GB/s,visible
+a,Read,16,TENT,Throughput,183.503932,GB/s,visible
+a,Read,24,TENT,Throughput,184.673288,GB/s,visible
+a,Read,32,TENT,Throughput,184.835681,GB/s,visible
+a,Read,40,TENT,Throughput,185.545898,GB/s,visible
+a,Read,48,TENT,Throughput,181.509165,GB/s,visible
+a,Read,56,TENT,Throughput,182.206509,GB/s,visible
+a,Read,64,TENT,Throughput,187.420487,GB/s,visible
+a,Read,1,Mooncake TE,Throughput,9.954983,GB/s,visible
+a,Read,8,Mooncake TE,Throughput,78.6438,GB/s,visible
+a,Read,16,Mooncake TE,Throughput,127.8337,GB/s,visible
+a,Read,24,Mooncake TE,Throughput,170.4128,GB/s,visible
+a,Read,32,Mooncake TE,Throughput,170.3409,GB/s,visible
+a,Read,40,Mooncake TE,Throughput,170.5579,GB/s,visible
+a,Read,48,Mooncake TE,Throughput,170.5584,GB/s,visible
+a,Read,56,Mooncake TE,Throughput,165.2823,GB/s,visible
+a,Read,64,Mooncake TE,Throughput,167.6599,GB/s,visible
+a,Read,1,NIXL,Throughput,9.089156,GB/s,visible
+a,Read,8,NIXL,Throughput,15.769119,GB/s,visible
+a,Read,16,NIXL,Throughput,,GB/s,missing_in_source
+a,Read,24,NIXL,Throughput,,GB/s,missing_in_source
+a,Read,32,NIXL,Throughput,,GB/s,missing_in_source
+a,Read,40,NIXL,Throughput,,GB/s,missing_in_source
+a,Read,48,NIXL,Throughput,,GB/s,missing_in_source
+a,Read,56,NIXL,Throughput,,GB/s,missing_in_source
+a,Read,64,NIXL,Throughput,,GB/s,missing_in_source
+b,Read,1,TENT,P99 latency,212,us,visible
+b,Read,8,TENT,P99 latency,254,us,visible
+b,Read,16,TENT,P99 latency,377,us,visible
+b,Read,24,TENT,P99 latency,555,us,visible
+b,Read,32,TENT,P99 latency,733,us,visible
+b,Read,40,TENT,P99 latency,915,us,visible
+b,Read,48,TENT,P99 latency,1325,us,visible
+b,Read,56,TENT,P99 latency,1785,us,visible
+b,Read,64,TENT,P99 latency,1737,us,visible
+b,Read,1,Mooncake TE,P99 latency,457.4,us,visible
+b,Read,8,Mooncake TE,P99 latency,410,us,visible
+b,Read,16,Mooncake TE,P99 latency,559,us,visible
+b,Read,24,Mooncake TE,P99 latency,675,us,visible
+b,Read,32,Mooncake TE,P99 latency,1089,us,visible
+b,Read,40,Mooncake TE,P99 latency,1486,us,visible
+b,Read,48,Mooncake TE,P99 latency,1584,us,visible
+b,Read,56,Mooncake TE,P99 latency,1768,us,visible
+b,Read,64,Mooncake TE,P99 latency,1773,us,visible
+b,Read,1,NIXL,P99 latency,451,us,visible
+b,Read,8,NIXL,P99 latency,2084,us,visible
+b,Read,16,NIXL,P99 latency,,us,missing_in_source
+b,Read,24,NIXL,P99 latency,,us,missing_in_source
+b,Read,32,NIXL,P99 latency,,us,missing_in_source
+b,Read,40,NIXL,P99 latency,,us,missing_in_source
+b,Read,48,NIXL,P99 latency,,us,missing_in_source
+b,Read,56,NIXL,P99 latency,,us,missing_in_source
+b,Read,64,NIXL,P99 latency,,us,missing_in_source

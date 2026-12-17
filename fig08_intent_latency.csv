@@ -1,0 +1,17 @@
+﻿panel,condition,request_class,percentile,configuration,latency_ms
+a,Normal,P/D,P50,w/o Intent,0.45
+a,Normal,P/D,P50,w/ Intent,0.39
+a,Normal,Store,P50,w/o Intent,2.75
+a,Normal,Store,P50,w/ Intent,2.18
+a,w/ Contention,P/D,P50,w/o Intent,0.67
+a,w/ Contention,P/D,P50,w/ Intent,0.48
+a,w/ Contention,Store,P50,w/o Intent,4.88
+a,w/ Contention,Store,P50,w/ Intent,2.02
+b,Normal,P/D,P99,w/o Intent,21.71
+b,Normal,P/D,P99,w/ Intent,1.19
+b,Normal,Store,P99,w/o Intent,36.20
+b,Normal,Store,P99,w/ Intent,28.35
+b,w/ Contention,P/D,P99,w/o Intent,21.60
+b,w/ Contention,P/D,P99,w/ Intent,2.95
+b,w/ Contention,Store,P99,w/o Intent,38.11
+b,w/ Contention,Store,P99,w/ Intent,27.48

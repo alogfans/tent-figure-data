@@ -1,0 +1,17 @@
+﻿panel,flow,configuration,percentile,latency_est_us
+a,Mice Flow,No QoS,P50,35.8
+a,Mice Flow,No QoS,P99,42.0
+a,Mice Flow,H+M,P50,35.5
+a,Mice Flow,H+M,P99,42.0
+a,Mice Flow,H+L,P50,30.4
+a,Mice Flow,H+L,P99,42.0
+a,Mice Flow,Solo,P50,22.3
+a,Mice Flow,Solo,P99,28.0
+b,Elephant Flow,No QoS,P50,2894
+b,Elephant Flow,No QoS,P99,3179
+b,Elephant Flow,H+M,P50,3103
+b,Elephant Flow,H+M,P99,5809
+b,Elephant Flow,H+L,P50,4307
+b,Elephant Flow,H+L,P99,6512
+b,Elephant Flow,Solo,P50,2684
+b,Elephant Flow,Solo,P99,3008

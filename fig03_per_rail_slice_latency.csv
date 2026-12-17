@@ -1,0 +1,9 @@
+﻿nic,state_aware_mean_slice_latency_ms,round_robin_mean_slice_latency_ms
+NIC0,0.511,0.579
+NIC1,0.494,0.804
+NIC2,0.51,0.578
+NIC3,0.488,0.785
+NIC4,0.491,0.797
+NIC5,0.515,0.575
+NIC6,0.486,0.774
+NIC7,0.506,0.568

@@ -1,0 +1,22 @@
+﻿figure,panel,pdf_page,topic,data_file,rows,data_origin,source,notes
+1,a–b,3,应用线程与工作线程提交,fig01_execution_tradeoffs_raw.csv,15,源 CSV 原样复制,D:\Mooncake_Figures\regenerated_figures_bundle.zip!/output/regenerated_figures/data/execution_tradeoffs_raw.csv,完整的 15 个请求大小，含平均延迟。源表头的 _gbps 对应论文纵轴 GB/s。
+1,a–b,3,应用线程与工作线程提交,fig01_execution_tradeoffs_plot.csv,12,源 CSV 筛选,D:\Mooncake_Figures\regenerated_figures_bundle.zip!/output/regenerated_figures/data/execution_tradeoffs_raw.csv | D:\Mooncake_Figures\execution_tradeoffs.py,终稿绘制 16 KB 至 32 MB，请求间隔 10 ms。
+2,a–b,3,SGLang RDMA 流量跟踪,fig02_rdma_traffic_raw.csv,5172,源 CSV 原样复制,D:\Mooncake_Figures\regenerated_figures_bundle.zip!/output/regenerated_figures/data/rdma_traffic_raw.csv,逐传输记录。length 单位为字节，时间戳沿用原文件。
+2,a,3,大传输条件 CDF,fig02a_large_transfer_cdf.csv,77,逐笔数据聚合,D:\Mooncake_Figures\regenerated_figures_bundle.zip!/output/regenerated_figures/data/rdma_traffic_raw.csv | D:\Mooncake_Figures\trace_overlap.py,阈值严格大于 8 MiB。每行按传输大小聚合，CDF 为各序列累计条数除以总条数。
+2,b,3,流量构成,fig02b_traffic_composition.csv,60,逐笔数据聚合,D:\Mooncake_Figures\regenerated_figures_bundle.zip!/output/regenerated_figures/data/rdma_traffic_raw.csv | D:\Mooncake_Figures\trace_overlap.py,以首条时间戳后第 30 秒为窗口起点，窗口长 300 秒，按 5 秒左闭右开分箱。时间列相对于该窗口起点。
+3,,4,各网卡的平均 slice 延迟,fig03_per_rail_slice_latency.csv,8,绘图脚本原值,D:\Mooncake_Figures\motivation.py,与终稿 16 个柱高逐一核对。
+4,,4,TENT 架构和执行流程,,0,示意图,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,图中无数值型观测序列。
+5,,6,内存段元数据结构,,0,示意图,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,图中无数值型观测序列。
+6,,6,分阶段传输路径,,0,示意图,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,图中无数值型观测序列。
+7,,8,工作线程提交的 RDMA 执行路径,,0,示意图,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,图中无数值型观测序列。
+8,a–b,10,意图执行前后的 P50/P99 延迟,fig08_intent_latency.csv,16,绘图脚本原值与图中标注,D:\Mooncake_Figures\intent_latency.py | C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,实验条件和图例采用终稿名称。延迟与 16 个柱上标签一致。
+9,a–f,11,H20 写入 P99 延迟,fig09_write_p99.csv,30,PDF 图中标注,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,保留柱上显示精度，值为五次运行的中位数。留空的交叉流量字段表示该面板未标示相应数值。
+10,a–b,12,软件 QoS 对两类流量的延迟影响,fig10_software_qos_latency.csv,16,PDF 矢量反算（近似）,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,按柱形边框与纵轴刻度线性换算。Mice 保留 0.1 µs，Elephant 保留 1 µs。
+11,a–b,12,截止时间达标率,fig11_deadline_attainment.csv,7,PDF 图中标注,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,"60,000 writes/s。A、B 分别为三次、五次运行的中位数。0 为图中标注值。"
+12,a–d,14,主机到主机读写吞吐与 P99 延迟,fig12_host_to_host.csv,240,源 CSV 规整,D:\Mooncake_Figures\host-to-host.csv,保留原始数值精度。plot_point_status 标记绘图范围和缺值。保留源数据中的全部读写点。P99 面板可见范围从 256 KiB 起，纵轴上限 1200 µs。
+13,a–b,14,GPU 到 GPU 写吞吐与 P99 延迟,fig13_gpu_to_gpu_write.csv,120,源 CSV 规整,D:\Mooncake_Figures\gpu-to-gpu.csv,保留原始数值精度。plot_point_status 标记绘图范围和缺值。终稿只绘制 Write 段。P99 面板可见范围从 256 KiB 起。
+14,a–b,14,端到端延迟分解,fig14_latency_breakdown.csv,2,PDF 图中标注与矢量反算（近似）,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,总延迟和硬件传输占比为图中标注。各阶段按堆叠条宽度和横轴刻度估算，受图中四舍五入影响。
+15,a–b,14,提交线程数与 GPU 到 GPU 读性能,fig15_submission_threads.csv,54,源 CSV 规整,D:\Mooncake_Figures\thread.csv,保留原始数值精度。plot_point_status 标记绘图范围和缺值。使用与终稿匹配的 thread.csv。NIXL 从 16 线程起的测值在源文件中为空。
+16,,14,批大小与主机到主机写吞吐,fig16_write_batch_size.csv,24,源 CSV 规整,D:\Mooncake_Figures\batch.csv,保留原始数值精度。plot_point_status 标记绘图范围和缺值。终稿只绘制 Write Throughput 段。
+17,a,15,单 rail 故障与恢复,fig17a_fail_stop_raw.csv,1000,源 CSV 原样复制,D:\Mooncake_Figures\fail_sim.csv,逐时间采样，覆盖至约 5000 ms。原绘图脚本只显示到 3500 ms，原始记录与终稿矢量曲线核对一致。
+17,b,15,NIC 0 降速与恢复,fig17b_per_rail_degradation.csv,124,PDF 矢量反算（近似）,C:\Users\Ren Feng\Downloads\TENT__FinalPaper.pdf,从两条曲线的矢量顶点按坐标轴换算，未插值。绘图环节可能已简化路径，顶点数不代表采样数。
